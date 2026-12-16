@@ -18,7 +18,7 @@ Hands-on Security Operations Center (SOC) alert investigations completed on Lets
 * **What I Checked:** Examined the sender email, SMTP IP (`132.232.40.201`), email delivery logs, and scanned the URL using VirusTotal, AbuseIPDB, and Threat Intel.
 * **Result:** **True Positive** (Real Attack — 11 security engines confirmed the website spreads Lumma Stealer malware using a fake "Click Fix" prompt, and the email had already reached the user's inbox).
 * **Action Taken:** Deleted the phishing email from the user's inbox, blocked the malicious sender and domain, and escalated the alert for endpoint checks.
-* **Proof:** ![Alert 2 Screenshot](alert2.png)
+* **Proof:** ![Alert 2 Screenshot](alert2.jpeg)
 
 ---
 
@@ -27,4 +27,4 @@ Hands-on Security Operations Center (SOC) alert investigations completed on Lets
 * **What I Checked:** Analyzed web server access logs, suspicious POST requests, MITRE ATT&CK indicators (`T1190`, `T1078`, `T1059.003`), and post-exploitation endpoint activity.
 * **Result:** **True Positive** (Real Attack — Confirmed active exploitation attempt against the SharePoint server).
 * **Action Taken:** Isolated the affected server (`SharePoint01`) for emergency patching, rotated machine keys, and documented the incident for Tier-2 escalation.
-* **Proof:** ![Alert 3 Screenshot](alert3.png)
+* **Proof:** ![Alert 3 Screenshot](alert3.jpeg)
