@@ -9,7 +9,7 @@ Hands-on Security Operations Center (SOC) alert investigations completed on Lets
 * **What I Checked:** Inspected the file hash, process execution history, and the download URL using Threat Intel and Log Management.
 * **Result:** **True Positive** (Real Attack — `svohost.exe` was flagged as malicious by 30 security vendors, and the device allowed it to run).
 * **Action Taken:** Recorded the malicious download link as an artifact and documented the full attack timeline for escalation.
-* **Proof:** ![Alert 1 Screenshot](alert1.png)
+* **Proof:** ![Alert 1 Screenshot](alert1.jpeg)
 
 ---
 
